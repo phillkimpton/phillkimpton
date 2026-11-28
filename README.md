@@ -1,8 +1,6 @@
-## Hi there! 👋
+## Hi there! I'm Phill 👋
 
-## About Me
-
-I'm a Security consultant by trade, cyber nerd by nature, AI tinkerer at night.
+A Security consultant by trade, cyber nerd by nature, AI tinkerer at night.
 
 Senior Security Consultant | Exposure & Attack Surface Management, Vulnerability Management, Offensive Security, Security Engineering
 
