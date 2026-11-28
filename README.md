@@ -23,5 +23,5 @@ Most of it is private client work. The public shelf here is deliberately small.
 ### Certs
 OSCP, GPEN.
 
-## To do
+To do
 OSAI+
